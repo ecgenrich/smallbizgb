@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Street Outreach Data Collection</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Street Outreach Data Collection</h1>
+            <p class="subtitle">Volunteer Data Entry for HMIS/Clarity</p>
+        </header>
+
+        <div class="action-buttons">
+            <button id="newEntryBtn" class="btn btn-primary">New Entry</button>
+            <button id="viewEntriesBtn" class="btn btn-secondary">View Entries (<span id="entryCount">0</span>)</button>
+            <button id="exportBtn" class="btn btn-success">Export to CSV</button>
+            <button id="clearDataBtn" class="btn btn-danger">Clear All Data</button>
+        </div>
+
+        <!-- Data Entry Form -->
+        <div id="entryForm" class="form-container" style="display: none;">
+            <h2>Client Encounter Form</h2>
+            <form id="clientForm">
+                <!-- Encounter Information -->
+                <fieldset>
+                    <legend>Encounter Information</legend>
+                    <div class="form-group">
+                        <label for="encounterDate">Date of Encounter *</label>
+                        <input type="date" id="encounterDate" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="encounterTime">Time of Encounter</label>
+                        <input type="time" id="encounterTime">
+                    </div>
+                    <div class="form-group">
+                        <label for="location">Location *</label>
+                        <input type="text" id="location" placeholder="Street address or landmark" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="volunteerName">Volunteer Name *</label>
+                        <input type="text" id="volunteerName" required>
+                    </div>
+                </fieldset>
+
+                <!-- Client Information -->
+                <fieldset>
+                    <legend>Client Information</legend>
+                    <div class="form-group">
+                        <label for="firstName">First Name *</label>
+                        <input type="text" id="firstName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="middleName">Middle Name</label>
+                        <input type="text" id="middleName">
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Last Name *</label>
+                        <input type="text" id="lastName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="nickname">Nickname/Street Name</label>
+                        <input type="text" id="nickname">
+                    </div>
+                    <div class="form-group">
+                        <label for="dob">Date of Birth</label>
+                        <input type="date" id="dob">
+                    </div>
+                    <div class="form-group">
+                        <label for="ssn">Social Security Number (Last 4)</label>
+                        <input type="text" id="ssn" placeholder="Optional - Last 4 digits" maxlength="4" pattern="[0-9]{4}">
+                    </div>
+                </fieldset>
+
+                <!-- Demographics -->
+                <fieldset>
+                    <legend>Demographics</legend>
+                    <div class="form-group">
+                        <label for="gender">Gender</label>
+                        <select id="gender">
+                            <option value="">Select...</option>
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                            <option value="Transgender">Transgender</option>
+                            <option value="Non-Binary">Non-Binary</option>
+                            <option value="Questioning">Questioning</option>
+                            <option value="Other">Other</option>
+                            <option value="Declined">Client Doesn't Know/Declined</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="race">Race</label>
+                        <select id="race">
+                            <option value="">Select...</option>
+                            <option value="American Indian/Alaska Native">American Indian/Alaska Native</option>
+                            <option value="Asian">Asian</option>
+                            <option value="Black/African American">Black/African American</option>
+                            <option value="Native Hawaiian/Pacific Islander">Native Hawaiian/Pacific Islander</option>
+                            <option value="White">White</option>
+                            <option value="Multiple Races">Multiple Races</option>
+                            <option value="Declined">Client Doesn't Know/Declined</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="ethnicity">Ethnicity</label>
+                        <select id="ethnicity">
+                            <option value="">Select...</option>
+                            <option value="Hispanic/Latino">Hispanic/Latino</option>
+                            <option value="Non-Hispanic/Non-Latino">Non-Hispanic/Non-Latino</option>
+                            <option value="Declined">Client Doesn't Know/Declined</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="veteran">Veteran Status</label>
+                        <select id="veteran">
+                            <option value="">Select...</option>
+                            <option value="Yes">Yes</option>
+                            <option value="No">No</option>
+                            <option value="Declined">Client Doesn't Know/Declined</option>
+                        </select>
+                    </div>
+                </fieldset>
+
+                <!-- Housing Status -->
+                <fieldset>
+                    <legend>Housing & Living Situation</legend>
+                    <div class="form-group">
+                        <label for="housingStatus">Current Living Situation *</label>
+                        <select id="housingStatus" required>
+                            <option value="">Select...</option>
+                            <option value="Place not meant for habitation">Place not meant for habitation (street, vehicle, park)</option>
+                            <option value="Emergency shelter">Emergency shelter</option>
+                            <option value="Transitional housing">Transitional housing</option>
+                            <option value="Safe Haven">Safe Haven</option>
+                            <option value="Hotel/Motel - no voucher">Hotel/Motel - no voucher</option>
+                            <option value="Staying with friends/family - temporary">Staying with friends/family - temporary</option>
+                            <option value="Permanent housing">Permanent housing</option>
+                            <option value="Other">Other</option>
+                            <option value="Declined">Client Doesn't Know/Declined</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="lengthHomeless">Approximate Length of Time Homeless</label>
+                        <select id="lengthHomeless">
+                            <option value="">Select...</option>
+                            <option value="Less than 1 week">Less than 1 week</option>
+                            <option value="1 week to 1 month">1 week to 1 month</option>
+                            <option value="1 to 3 months">1 to 3 months</option>
+                            <option value="3 to 6 months">3 to 6 months</option>
+                            <option value="6 months to 1 year">6 months to 1 year</option>
+                            <option value="1 to 2 years">1 to 2 years</option>
+                            <option value="More than 2 years">More than 2 years</option>
+                            <option value="Declined">Client Doesn't Know/Declined</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="chronicHomeless">Chronically Homeless?</label>
+                        <select id="chronicHomeless">
+                            <option value="">Select...</option>
+                            <option value="Yes">Yes</option>
+                            <option value="No">No</option>
+                            <option value="Unknown">Unknown</option>
+                        </select>
+                    </div>
+                </fieldset>
+
+                <!-- Services & Needs -->
+                <fieldset>
+                    <legend>Services Provided & Needs Identified</legend>
+                    <div class="form-group">
+                        <label>Services Provided (check all that apply)</label>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" name="service" value="Food"> Food</label>
+                            <label><input type="checkbox" name="service" value="Water"> Water</label>
+                            <label><input type="checkbox" name="service" value="Clothing"> Clothing</label>
+                            <label><input type="checkbox" name="service" value="Hygiene Items"> Hygiene Items</label>
+                            <label><input type="checkbox" name="service" value="Blankets/Sleeping Bag"> Blankets/Sleeping Bag</label>
+                            <label><input type="checkbox" name="service" value="First Aid"> First Aid</label>
+                            <label><input type="checkbox" name="service" value="Resource Information"> Resource Information</label>
+                            <label><input type="checkbox" name="service" value="Shelter Referral"> Shelter Referral</label>
+                            <label><input type="checkbox" name="service" value="Healthcare Referral"> Healthcare Referral</label>
+                            <label><input type="checkbox" name="service" value="Mental Health Referral"> Mental Health Referral</label>
+                            <label><input type="checkbox" name="service" value="Substance Abuse Referral"> Substance Abuse Referral</label>
+                            <label><input type="checkbox" name="service" value="Employment Assistance"> Employment Assistance</label>
+                            <label><input type="checkbox" name="service" value="Benefits Enrollment"> Benefits Enrollment</label>
+                            <label><input type="checkbox" name="service" value="ID Assistance"> ID Assistance</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Immediate Needs Identified (check all that apply)</label>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" name="need" value="Shelter"> Shelter</label>
+                            <label><input type="checkbox" name="need" value="Medical Care"> Medical Care</label>
+                            <label><input type="checkbox" name="need" value="Mental Health Services"> Mental Health Services</label>
+                            <label><input type="checkbox" name="need" value="Substance Abuse Treatment"> Substance Abuse Treatment</label>
+                            <label><input type="checkbox" name="need" value="Food"> Food</label>
+                            <label><input type="checkbox" name="need" value="Clothing"> Clothing</label>
+                            <label><input type="checkbox" name="need" value="Income/Employment"> Income/Employment</label>
+                            <label><input type="checkbox" name="need" value="Benefits (SSI/SSDI/SNAP)"> Benefits (SSI/SSDI/SNAP)</label>
+                            <label><input type="checkbox" name="need" value="Legal Assistance"> Legal Assistance</label>
+                            <label><input type="checkbox" name="need" value="Transportation"> Transportation</label>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <!-- Additional Information -->
+                <fieldset>
+                    <legend>Additional Information</legend>
+                    <div class="form-group">
+                        <label for="medicalConcerns">Medical Concerns/Observations</label>
+                        <textarea id="medicalConcerns" rows="3" placeholder="Any visible injuries, medical issues, or health concerns"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="notes">Additional Notes</label>
+                        <textarea id="notes" rows="4" placeholder="Any other relevant information about the encounter"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="followUp">Follow-up Action Needed?</label>
+                        <select id="followUp">
+                            <option value="No">No</option>
+                            <option value="Yes">Yes</option>
+                        </select>
+                    </div>
+                    <div class="form-group" id="followUpNotesGroup" style="display: none;">
+                        <label for="followUpNotes">Follow-up Details</label>
+                        <textarea id="followUpNotes" rows="2" placeholder="Describe what follow-up is needed"></textarea>
+                    </div>
+                </fieldset>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Save Entry</button>
+                    <button type="button" id="cancelBtn" class="btn btn-secondary">Cancel</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Entries List -->
+        <div id="entriesList" class="entries-container" style="display: none;">
+            <h2>Saved Entries</h2>
+            <div id="entriesContent"></div>
+            <button id="closeEntriesBtn" class="btn btn-secondary">Close</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
