@@ -1,0 +1,9 @@
+Census Block Group,Neighborhood Name,Tree Equity Score 2026,Target Score 2030,Current Canopy %,Target Canopy %,Trees Needed,Trees Planted 2026,Trees Planned 2027,Priority Tier,Population,Median Income,Heat Index,Health Priority Score,Last Updated,Notes
+550090001001,Downtown West,65,75,12.5,25.0,450,15,50,Tier 1 - Highest,3250,32500,High,85,2026-01-25,Commercial/residential mixed use
+550090001002,Downtown East,68,75,14.2,24.0,380,12,45,Tier 1 - Highest,2890,34200,High,82,2026-01-25,Near transit hub
+550090002003,Eastside,58,75,8.5,22.0,620,25,75,Tier 1 - Highest,4120,28900,Very High,91,2026-01-25,High health vulnerability
+550090003001,Westside Heights,72,80,18.5,28.0,280,8,35,Tier 2 - High,3580,41500,Medium,68,2026-01-25,School district priority
+550090003002,Broadway District,71,80,16.8,26.0,310,10,40,Tier 2 - High,2950,38700,Medium-High,72,2026-01-25,Commercial corridor
+550090004001,Northside,78,85,22.4,30.0,185,5,25,Tier 2 - High,3890,45200,Medium,55,2026-01-25,Park expansion planned
+550090004002,University Area,82,90,28.5,35.0,120,3,15,Tier 3 - Moderate,2450,52000,Low,42,2026-01-25,UWGB partnership
+550090005001,Bay Beach,88,95,35.2,40.0,65,2,10,Tier 3 - Moderate,1980,58500,Low,35,2026-01-25,Near waterfront

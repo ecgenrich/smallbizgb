@@ -1,0 +1,14 @@
+Site Type,Description,Best Large Trees,Best Medium Trees,Best Small Trees,Spacing Requirements,Key Considerations,Priority Score Multiplier
+Street Tree - Wide Boulevard,6+ ft planting strip; No overhead utilities,Northern Red Oak; Bur Oak; American Linden,Serviceberry; Ironwood,N/A,40-50 ft apart,Adequate soil volume; Sidewalk clearance,1.0
+Street Tree - Standard,4-6 ft planting strip; Some utilities,Hackberry; Kentucky Coffeetree,Serviceberry; Ironwood,Pagoda Dogwood; Crabapple,35-40 ft apart,Utility conflicts; Sight lines,1.0
+Street Tree - Narrow,Under 4 ft strip; Overhead utilities,N/A,N/A,Pagoda Dogwood; Crabapple; Hawthorn,25-30 ft apart,Small tree only; Root space limited,0.8
+Park - Open Lawn,Large open areas in public parks,Bur Oak; Northern Red Oak; Sugar Maple,Yellowwood; Serviceberry,Any,50-60 ft apart,Maintenance access; Event use,1.2
+Park - Playground,Near children's play areas,American Linden; Hackberry,Serviceberry; Ironwood,Pagoda Dogwood,30-40 ft apart,Clean-fruited varieties; No thorns,1.3
+School Campus,School grounds and safe routes,Hackberry; Kentucky Coffeetree; Linden,Serviceberry; Ironwood,Crabapple; Pagoda Dogwood,35-45 ft apart,Non-toxic; Clean fruit; Shade paths,1.5
+Transit Stop,Bus stops and transit stations,Kentucky Coffeetree; Hackberry,Serviceberry,Crabapple,Single tree placement,Heat reduction; Visibility; Maintenance,1.4
+Public Housing,Low-income housing developments,American Linden; Hackberry; Northern Red Oak,Serviceberry; Yellowwood,Pagoda Dogwood; Crabapple,40-50 ft apart,Shade; Building clearance; Resident input,1.5
+Senior Center,Facilities serving elderly populations,American Linden; Sugar Maple,Serviceberry; Yellowwood,Crabapple,35-45 ft apart,Dense shade; Benches nearby; Allergies,1.4
+Commercial Corridor,Shopping and business districts,Kentucky Coffeetree; Hackberry,Serviceberry,Crabapple,30-40 ft apart,Signage clearance; Parking access,1.1
+Parking Lot,Commercial parking areas,Hackberry; Kentucky Coffeetree,Serviceberry,N/A,Island placement,Heat reduction; Salt tolerance; Root barriers,1.0
+Residential - Front Yard,Private residential properties,Varies by lot size,Serviceberry; Yellowwood,Pagoda Dogwood; Crabapple,Owner preference,Setbacks; Utilities; Owner commitment,0.9
+Industrial Buffer,Screening industrial areas,Bur Oak; Hackberry,Ironwood,Hawthorn,25-35 ft (dense),Air quality; Screening; Resilience,1.1

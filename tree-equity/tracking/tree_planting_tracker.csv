@@ -1,0 +1,6 @@
+Tree ID,Date Planted,Species,Common Name,Size Category,Location Address,Census Block Group,Tree Equity Score,Latitude,Longitude,Planting Type,Site Type,Soil Condition,Planted By,Volunteer Hours,Cost,Funding Source,Status,Last Inspection,Survival Status,Notes
+TGB-2026-001,2026-04-15,Quercus rubra,Northern Red Oak,Large (40-60ft),123 Main St,550090001001,65,44.5192,-88.0198,Street Tree,Residential,Good,City Crew,0,450,DNR Grant,Planted,2026-04-20,Alive,Established well
+TGB-2026-002,2026-04-15,Acer saccharum,Sugar Maple,Large (40-60ft),456 Oak Ave,550090001001,65,44.5195,-88.0201,Street Tree,Residential,Good,City Crew,0,475,DNR Grant,Planted,2026-04-20,Alive,Minor leaf curl observed
+TGB-2026-003,2026-04-18,Amelanchier spp,Serviceberry,Medium (30-40ft),789 Elm St,550090002003,58,44.5210,-88.0225,Park Tree,Public Park,Fair,Volunteer Event,24,320,City Budget,Planted,2026-04-25,Alive,Mulched properly
+TGB-2026-004,2026-04-18,Cornus alternifolia,Pagoda Dogwood,Small (20-30ft),Green Bay Elementary,550090002003,58,44.5215,-88.0230,School Campus,School Route,Good,Volunteer Event,16,280,EPA Grant,Planted,2026-04-25,Alive,Near playground
+TGB-2026-005,2026-04-22,Gymnocladus dioicus,Kentucky Coffeetree,Large (40-60ft),Transit Stop 47,550090003002,72,44.5180,-88.0175,Transit Stop,Commercial,Fair,City Crew,0,520,IRA Funding,Planted,2026-04-28,Alive,High visibility location

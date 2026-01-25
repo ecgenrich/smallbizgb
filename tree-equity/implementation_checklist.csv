@@ -1,0 +1,39 @@
+Phase,Task ID,Task Description,Status,Responsible Party,Target Date,Dependencies,Notes
+Phase 1 - Foundation,1.1,Download Tree Equity Score data for Green Bay,Not Started,Project Lead,,None,Visit treeequityscore.org/methodology
+Phase 1 - Foundation,1.2,Create priority maps by neighborhood,Not Started,GIS Analyst,,"1.1 Complete",Use downloaded census block group data
+Phase 1 - Foundation,1.3,Establish baseline canopy coverage,Not Started,Project Lead,,"1.1 Complete",Use i-Tree Canopy tool
+Phase 1 - Foundation,1.4,Identify top 10 highest-priority neighborhoods,Not Started,Project Lead,,"1.2, 1.3 Complete",Focus on TES scores below 70
+Phase 1 - Foundation,1.5,Contact WI DNR Urban Forestry (Dan Buckler),Not Started,Project Lead,,None,Technical assistance request
+Phase 1 - Foundation,1.6,Meet with Green Bay Forestry Division,Not Started,Project Lead,,None,Establish partnership
+Phase 1 - Foundation,1.7,Conduct site assessments in priority areas,Not Started,Field Team,,"1.4 Complete",Document planting opportunities
+Phase 1 - Foundation,1.8,Survey available planting locations,Not Started,Field Team,,"1.7 Complete",Use site selection matrix
+Phase 1 - Foundation,1.9,Engage with neighborhood associations,Not Started,Outreach Coordinator,,"1.4 Complete",Priority neighborhoods first
+Phase 1 - Foundation,1.10,Conduct community input sessions,Not Started,Outreach Coordinator,,"1.9 Complete",Multilingual materials
+Phase 1 - Foundation,1.11,Identify community tree champions,Not Started,Outreach Coordinator,,"1.10 Complete",Volunteer leaders
+Phase 1 - Foundation,1.12,Develop species selection criteria,Not Started,Arborist,,"1.7 Complete",Use species guide template
+Phase 1 - Foundation,1.13,Finalize 5-year planting plan,Not Started,Project Lead,,"All 1.x Complete",Comprehensive planning document
+Phase 1 - Foundation,1.14,Establish annual tree planting targets,Not Started,Project Lead,,"1.13 Complete",By neighborhood
+Phase 1 - Foundation,1.15,Develop maintenance protocols,Not Started,Arborist,,"1.12 Complete",3-year establishment care
+Phase 1 - Foundation,1.16,Create monitoring framework,Not Started,Project Lead,,"1.15 Complete",Annual assessment protocol
+Phase 2 - Capacity,2.1,Evaluate current forestry division capacity,Not Started,City Administration,,None,Staffing assessment
+Phase 2 - Capacity,2.2,Identify staffing gaps,Not Started,City Administration,,"2.1 Complete",Compare to strategy needs
+Phase 2 - Capacity,2.3,Develop Urban Forestry Coordinator job description,Not Started,City Administration,,"2.2 Complete",If new position needed
+Phase 2 - Capacity,2.4,Establish Tree Equity Coalition,Not Started,Project Lead,,"1.6 Complete",Multi-stakeholder group
+Phase 2 - Capacity,2.5,Develop volunteer training program,Not Started,Outreach Coordinator,,"2.4 Complete",Planting and care certification
+Phase 2 - Capacity,2.6,Create youth employment program,Not Started,City Administration,,"2.4 Complete",Summer crew positions
+Phase 2 - Funding,3.1,Prepare 2027 DNR Urban Forestry Grant application,Not Started,Project Lead,,"1.13 Complete",July 2026 deadline
+Phase 2 - Funding,3.2,Contact State Forester re: IRA sub-grants,Not Started,Project Lead,,None,Federal funding opportunities
+Phase 2 - Funding,3.3,Explore EPA Environmental Justice Grants,Not Started,Project Lead,,None,Match with EJ communities
+Phase 2 - Funding,3.4,Approach local foundations,Not Started,Development,,"1.13 Complete",Green Bay Packers Foundation etc.
+Phase 2 - Funding,3.5,Develop corporate partnership program,Not Started,Development,,"2.4 Complete",Chamber of Commerce contacts
+Phase 2 - Funding,3.6,Establish tree fund donation mechanism,Not Started,City Administration,,"3.1 Complete",Public contribution option
+Phase 3 - Implementation,4.1,Procure tree stock for Year 1 planting,Not Started,Purchasing,,"3.x Funding Secured",Order 6+ months ahead
+Phase 3 - Implementation,4.2,Schedule spring planting events,Not Started,Project Lead,,"4.1 Complete",April-May timeframe
+Phase 3 - Implementation,4.3,Recruit and train volunteers,Not Started,Outreach Coordinator,,"2.5 Complete",Pre-planting sessions
+Phase 3 - Implementation,4.4,Execute spring planting,Not Started,Field Team,,"4.2, 4.3 Complete",Track all plantings
+Phase 3 - Implementation,4.5,Establish watering program,Not Started,Field Team,,"4.4 Complete",First-year critical
+Phase 3 - Implementation,4.6,Schedule fall planting events,Not Started,Project Lead,,"4.4 Complete",September-October
+Phase 3 - Implementation,4.7,Execute fall planting,Not Started,Field Team,,"4.6 Complete",Track all plantings
+Phase 3 - Implementation,4.8,Conduct annual survival assessment,Not Started,Arborist,,"4.4 Complete",End of growing season
+Phase 3 - Implementation,4.9,Prepare annual progress report,Not Started,Project Lead,,"4.8 Complete",Metrics and outcomes
+Phase 3 - Implementation,4.10,Update Tree Equity Score tracking,Not Started,GIS Analyst,,"4.9 Complete",Annual comparison

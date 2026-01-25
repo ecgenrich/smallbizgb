@@ -1,0 +1,22 @@
+Category,Item,Unit Cost Low,Unit Cost High,Quantity 2027,Subtotal Low,Subtotal High,Funding Source,Notes
+Tree Acquisition,Large Trees (B&B),350,450,200,70000,90000,Mixed,Balled and burlapped stock
+Tree Acquisition,Medium Trees (Container),250,350,150,37500,52500,Mixed,5-15 gallon containers
+Tree Acquisition,Small Trees (Container),175,275,150,26250,41250,Mixed,5-10 gallon containers
+Planting Labor,City Crew Planting,75,100,300,22500,30000,City Budget,Per tree installed
+Planting Labor,Contractor Planting,100,150,200,20000,30000,Grant Funding,Per tree installed
+Site Preparation,Soil Amendments,25,50,500,12500,25000,Mixed,Per planting site
+Site Preparation,Utility Locates,5,10,500,2500,5000,City Budget,Per site
+Establishment Care,Watering (Year 1),50,75,500,25000,37500,City Budget,Per tree year 1
+Establishment Care,Watering (Years 2-3),30,50,500,15000,25000,City Budget,Per tree per year
+Establishment Care,Mulching,15,25,500,7500,12500,City Budget,Per tree
+Equipment,Watering Equipment,5000,10000,1,5000,10000,City Budget,Tanks; hoses; truck mount
+Equipment,Planting Tools,2000,4000,1,2000,4000,City Budget,Shovels; bars; etc.
+Staffing,Urban Forestry Coordinator,55000,70000,1,55000,70000,City Budget,Full-time position
+Staffing,Seasonal Crew (4 positions),15000,20000,4,60000,80000,City Budget,April-October
+Outreach,Community Events,500,1000,12,6000,12000,Grant Funding,Per event
+Outreach,Educational Materials,2000,5000,1,2000,5000,Grant Funding,Annual printing
+Outreach,Signage,100,200,50,5000,10000,Grant Funding,Tree identification signs
+Monitoring,Annual Assessment,5000,10000,1,5000,10000,Grant Funding,Survival; condition surveys
+Administration,Grant Management,3000,5000,1,3000,5000,City Budget,Reporting; compliance
+Contingency,Tree Replacement (10%),40,60,50,2000,3000,City Budget,Failed tree replacement
+TOTAL,,,,,384750,557750,,Annual program estimate
